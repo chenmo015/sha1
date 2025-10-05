@@ -1,0 +1,29 @@
+{E:/Vivado project/A_7/sha_1/rtl/W_generate.v} {1 {vlog -work work -vopt {E:/Vivado project/A_7/sha_1/rtl/W_generate.v}
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module W_generate
+
+Top level modules:
+	W_generate
+
+} {} {}} {E:/Vivado project/A_7/sha_1/rtl/sha1_top.v} {1 {vlog -work work -vopt {E:/Vivado project/A_7/sha_1/rtl/sha1_top.v}
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module sha1_top
+
+Top level modules:
+	sha1_top
+
+} {} {}} {E:/Vivado project/A_7/sha_1/rtl/update.v} {1 {vlog -work work -vopt {E:/Vivado project/A_7/sha_1/rtl/update.v}
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module update
+
+Top level modules:
+	update
+
+} {} {}} {E:/Vivado project/A_7/sha_1/sim/sha1_top_tb.v} {1 {vlog -work work -vopt {E:/Vivado project/A_7/sha_1/sim/sha1_top_tb.v}
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module sha1_top_tb
+
+Top level modules:
+	sha1_top_tb
+
+} {} {}}

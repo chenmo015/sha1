@@ -1,0 +1,9 @@
+0.6
+2018.3
+Dec  7 2018
+00:33:28
+E:/Vivado project/A_7/sha_1/Vivado_project/sha1_top/sha1_top.sim/sim_1/behav/xsim/glbl.v,1544155481,verilog,,,,glbl,,,,,,,,
+E:/Vivado project/A_7/sha_1/rtl/W_generate.v,1719324290,verilog,,E:/Vivado project/A_7/sha_1/rtl/sha1_top.v,,W_generate,,,,,,,,
+E:/Vivado project/A_7/sha_1/rtl/sha1_top.v,1719471763,verilog,,E:/Vivado project/A_7/sha_1/rtl/update.v,,sha1_top,,,,,,,,
+E:/Vivado project/A_7/sha_1/rtl/update.v,1719471544,verilog,,E:/Vivado project/A_7/sha_1/sim/sha1_top_tb.v,,update,,,,,,,,
+E:/Vivado project/A_7/sha_1/sim/sha1_top_tb.v,1719323641,verilog,,,,sha1_top_tb,,,,,,,,

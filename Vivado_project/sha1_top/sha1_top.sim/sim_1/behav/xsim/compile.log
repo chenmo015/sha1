@@ -1,0 +1,10 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Vivado project/A_7/sha_1/rtl/W_generate.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module W_generate
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Vivado project/A_7/sha_1/rtl/sha1_top.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sha1_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Vivado project/A_7/sha_1/rtl/update.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module update
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Vivado project/A_7/sha_1/sim/sha1_top_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sha1_top_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "E:/Vivado project/A_7/sha_1/Vivado_project/sha1_top/sha1_top.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

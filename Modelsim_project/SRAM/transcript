@@ -1,0 +1,21 @@
+# Reading D:/modelsim_10.1_c/tcl/vsim/pref.tcl 
+# //  ModelSim SE-64 10.1c Jul 28 2012 
+# //
+# //  Copyright 1991-2012 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# OpenFile {E:/Vivado project/A_7/sha_1/Modelsim_project/SRAM/SRAM.mpf} 
+# Loading project SRAM
+# Compile of SRAM.v was successful.
+# Compile of SRAM_tb.v was successful.
+# 2 compiles, 0 failed with no errors. 
+vsim -gui -novopt work.SRAM_tb
+# vsim -gui -novopt work.SRAM_tb 
+add wave -position insertpoint sim:/SRAM_tb/SRAM_inst/*
+restart
+run -all
+# Break in Module SRAM_tb at E:/Vivado project/A_7/sha_1/sim/SRAM_tb.v line 33

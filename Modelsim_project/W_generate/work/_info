@@ -1,0 +1,43 @@
+m255
+K3
+13
+cModel Technology
+dE:\Vivado project\A_7\tube8\Modelsim project
+vW_generate
+VYHzcLRBD3UNMn[CP08We^3
+r1
+!s85 0
+31
+IB83]8:`SPO6DJm9MT<bFo2
+Z0 dE:\Vivado project\A_7\sha_1\Modelsim_project\W_generate
+w1719231090
+8E:/Vivado project/A_7/sha_1/rtl/W_generate.v
+FE:/Vivado project/A_7/sha_1/rtl/W_generate.v
+L0 4
+Z1 OL;L;10.1c;51
+Z2 o-work work -L mtiAvm -L mtiOvm -L mtiUvm -L mtiUPF
+n@w_generate
+!s100 L_BH6>fGM7jj?=m]]Ygk70
+!s108 1719231816.549000
+!s107 E:/Vivado project/A_7/sha_1/rtl/W_generate.v|
+!s90 -reportprogress|300|-work|work|-vopt|E:/Vivado project/A_7/sha_1/rtl/W_generate.v|
+!i10b 1
+vW_generate_tb
+VfISPH^]4SKb3]gm8D>QbV0
+r1
+31
+ILVTCW_=m?[;8fS:4T:jI;0
+Z3 dE:\Vivado project\A_7\sha_1\Modelsim_project\W_generate
+w1719231817
+8E:/Vivado project/A_7/sha_1/sim/W_generate_tb.v
+FE:/Vivado project/A_7/sha_1/sim/W_generate_tb.v
+L0 3
+R1
+R2
+n@w_generate_tb
+!s85 0
+!i10b 1
+!s100 7`ZogDicFiTUnjc<D9E=P2
+!s108 1719231817.745000
+!s107 E:/Vivado project/A_7/sha_1/sim/W_generate_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|E:/Vivado project/A_7/sha_1/sim/W_generate_tb.v|

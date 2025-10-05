@@ -1,0 +1,34 @@
+`timescale 1ns/100ps
+
+//顶层模块，调用W_generate和update
+module sha1_top(
+    clk,
+    rst_n,
+    data_in,
+    key_en,
+    data_out
+);
+    input clk;
+    input rst_n;
+    input [511:0]data_in;
+    input key_en;
+    output wire [159:0]data_out;
+    
+    wire [31:0]W;
+    
+    W_generate W_generate_inst(
+        .clk(clk),
+        .rst_n(rst_n),
+        .data_in(data_in),
+        .key_en(key_en),
+        .W_out(W)
+    );
+    
+    update update_inst(
+        .clk(clk),
+        .rst_n(rst_n),
+        .W_in(W),
+        .data_out(data_out)
+    );
+
+endmodule

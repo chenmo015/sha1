@@ -1,0 +1,337 @@
+
+*** Running vivado
+    with args -log sha1_top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source sha1_top.tcl
+
+
+****** Vivado v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source sha1_top.tcl -notrace
+Command: synth_design -top sha1_top -part xc7a35tfgg484-2
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 35240 
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 362.273 ; gain = 100.488
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'sha1_top' [E:/Vivado project/A_7/sha_1/rtl/sha1_top.v:4]
+INFO: [Synth 8-6157] synthesizing module 'W_generate' [E:/Vivado project/A_7/sha_1/rtl/W_generate.v:4]
+WARNING: [Synth 8-5788] Register W_store_reg[15] in module W_generate is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/Vivado project/A_7/sha_1/rtl/W_generate.v:22]
+WARNING: [Synth 8-5788] Register W_store_reg[14] in module W_generate is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/Vivado project/A_7/sha_1/rtl/W_generate.v:22]
+WARNING: [Synth 8-5788] Register W_store_reg[13] in module W_generate is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/Vivado project/A_7/sha_1/rtl/W_generate.v:22]
+WARNING: [Synth 8-5788] Register W_store_reg[12] in module W_generate is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/Vivado project/A_7/sha_1/rtl/W_generate.v:22]
+WARNING: [Synth 8-5788] Register W_store_reg[11] in module W_generate is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/Vivado project/A_7/sha_1/rtl/W_generate.v:22]
+WARNING: [Synth 8-5788] Register W_store_reg[10] in module W_generate is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/Vivado project/A_7/sha_1/rtl/W_generate.v:22]
+WARNING: [Synth 8-5788] Register W_store_reg[9] in module W_generate is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/Vivado project/A_7/sha_1/rtl/W_generate.v:22]
+WARNING: [Synth 8-5788] Register W_store_reg[8] in module W_generate is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/Vivado project/A_7/sha_1/rtl/W_generate.v:22]
+WARNING: [Synth 8-5788] Register W_store_reg[7] in module W_generate is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/Vivado project/A_7/sha_1/rtl/W_generate.v:22]
+WARNING: [Synth 8-5788] Register W_store_reg[6] in module W_generate is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/Vivado project/A_7/sha_1/rtl/W_generate.v:22]
+WARNING: [Synth 8-5788] Register W_store_reg[5] in module W_generate is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/Vivado project/A_7/sha_1/rtl/W_generate.v:22]
+WARNING: [Synth 8-5788] Register W_store_reg[4] in module W_generate is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/Vivado project/A_7/sha_1/rtl/W_generate.v:22]
+WARNING: [Synth 8-5788] Register W_store_reg[3] in module W_generate is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/Vivado project/A_7/sha_1/rtl/W_generate.v:22]
+WARNING: [Synth 8-5788] Register W_store_reg[2] in module W_generate is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/Vivado project/A_7/sha_1/rtl/W_generate.v:22]
+WARNING: [Synth 8-5788] Register W_store_reg[1] in module W_generate is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/Vivado project/A_7/sha_1/rtl/W_generate.v:22]
+WARNING: [Synth 8-5788] Register W_store_reg[0] in module W_generate is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/Vivado project/A_7/sha_1/rtl/W_generate.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'W_generate' (1#1) [E:/Vivado project/A_7/sha_1/rtl/W_generate.v:4]
+INFO: [Synth 8-6157] synthesizing module 'update' [E:/Vivado project/A_7/sha_1/rtl/update.v:3]
+	Parameter K1 bound to: 1518500249 - type: integer 
+	Parameter K2 bound to: 1859775393 - type: integer 
+	Parameter K3 bound to: -1894007588 - type: integer 
+	Parameter K4 bound to: -899497514 - type: integer 
+WARNING: [Synth 8-6014] Unused sequential element temp_reg was removed.  [E:/Vivado project/A_7/sha_1/rtl/update.v:120]
+WARNING: [Synth 8-5788] Register A_reg in module update is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/Vivado project/A_7/sha_1/rtl/update.v:121]
+WARNING: [Synth 8-5788] Register B_reg in module update is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/Vivado project/A_7/sha_1/rtl/update.v:31]
+WARNING: [Synth 8-5788] Register C_reg in module update is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/Vivado project/A_7/sha_1/rtl/update.v:31]
+WARNING: [Synth 8-5788] Register D_reg in module update is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/Vivado project/A_7/sha_1/rtl/update.v:31]
+WARNING: [Synth 8-5788] Register E_reg in module update is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [E:/Vivado project/A_7/sha_1/rtl/update.v:125]
+INFO: [Synth 8-6155] done synthesizing module 'update' (2#1) [E:/Vivado project/A_7/sha_1/rtl/update.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'sha1_top' (3#1) [E:/Vivado project/A_7/sha_1/rtl/sha1_top.v:4]
+WARNING: [Synth 8-3331] design W_generate has unconnected port data_in[223]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 418.289 ; gain = 156.504
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 418.289 ; gain = 156.504
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tfgg484-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 418.289 ; gain = 156.504
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a35tfgg484-2
+INFO: [Synth 8-5546] ROM "flag" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "flag" won't be mapped to RAM because it is too sparse
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 420.453 ; gain = 158.668
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   5 Input     32 Bit       Adders := 1     
+	   2 Input      8 Bit       Adders := 1     
+	   2 Input      7 Bit       Adders := 1     
++---XORs : 
+	   4 Input     32 Bit         XORs := 1     
+	   3 Input     32 Bit         XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 22    
+	                8 Bit    Registers := 1     
+	                7 Bit    Registers := 1     
+	                1 Bit    Registers := 5     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 66    
+	   6 Input     32 Bit        Muxes := 1     
+	   2 Input      8 Bit        Muxes := 2     
+	   2 Input      7 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 4     
+	   6 Input      1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module W_generate 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      7 Bit       Adders := 1     
++---XORs : 
+	   4 Input     32 Bit         XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 16    
+	                7 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 48    
+	   2 Input      7 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+Module update 
+Detailed RTL Component Info : 
++---Adders : 
+	   5 Input     32 Bit       Adders := 1     
+	   2 Input      8 Bit       Adders := 1     
++---XORs : 
+	   3 Input     32 Bit         XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 6     
+	                8 Bit    Registers := 1     
+	                1 Bit    Registers := 4     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 18    
+	   6 Input     32 Bit        Muxes := 1     
+	   2 Input      8 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 3     
+	   6 Input      1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+INFO: [Synth 8-5546] ROM "flag" won't be mapped to RAM because it is too sparse
+WARNING: [Synth 8-3331] design W_generate has unconnected port data_in[223]
+INFO: [Synth 8-3886] merging instance 'update_inst/K_reg[0]' (FDPE) to 'update_inst/K_reg[23]'
+INFO: [Synth 8-3886] merging instance 'update_inst/K_reg[1]' (FDCE) to 'update_inst/K_reg[21]'
+INFO: [Synth 8-3886] merging instance 'update_inst/K_reg[2]' (FDCE) to 'update_inst/K_reg[31]'
+INFO: [Synth 8-3886] merging instance 'update_inst/K_reg[3]' (FDPE) to 'update_inst/K_reg[12]'
+INFO: [Synth 8-3886] merging instance 'update_inst/K_reg[4]' (FDPE) to 'update_inst/K_reg[17]'
+INFO: [Synth 8-3886] merging instance 'update_inst/K_reg[5]' (FDCE) to 'update_inst/K_reg[29]'
+INFO: [Synth 8-3886] merging instance 'update_inst/K_reg[6]' (FDCE) to 'update_inst/K_reg[31]'
+INFO: [Synth 8-3886] merging instance 'update_inst/K_reg[7]' (FDPE) to 'update_inst/K_reg[27]'
+INFO: [Synth 8-3886] merging instance 'update_inst/K_reg[8]' (FDPE) to 'update_inst/K_reg[30]'
+INFO: [Synth 8-3886] merging instance 'update_inst/K_reg[9]' (FDCE) to 'update_inst/K_reg[29]'
+INFO: [Synth 8-3886] merging instance 'update_inst/K_reg[10]' (FDCE) to 'update_inst/K_reg[24]'
+INFO: [Synth 8-3886] merging instance 'update_inst/K_reg[11]' (FDPE) to 'update_inst/K_reg[13]'
+INFO: [Synth 8-3886] merging instance 'update_inst/K_reg[14]' (FDPE) to 'update_inst/K_reg[30]'
+INFO: [Synth 8-3886] merging instance 'update_inst/K_reg[16]' (FDCE) to 'update_inst/K_reg[26]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (update_inst/\K_reg[18] )
+INFO: [Synth 8-3886] merging instance 'update_inst/K_reg[19]' (FDCE) to 'update_inst/K_reg[26]'
+INFO: [Synth 8-3886] merging instance 'update_inst/K_reg[20]' (FDCE) to 'update_inst/K_reg[26]'
+INFO: [Synth 8-3886] merging instance 'update_inst/K_reg[25]' (FDPE) to 'update_inst/K_reg[27]'
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (update_inst/\K_reg[27] )
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 606.297 ; gain = 344.512
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 606.297 ; gain = 344.512
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3886] merging instance 'W_generate_inst/key_en_copy_reg' (FDC) to 'update_inst/key_en_copy_reg'
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 606.297 ; gain = 344.512
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 606.297 ; gain = 344.512
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 606.297 ; gain = 344.512
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 606.297 ; gain = 344.512
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 606.297 ; gain = 344.512
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 606.297 ; gain = 344.512
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 606.297 ; gain = 344.512
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |    56|
+|3     |LUT1   |     2|
+|4     |LUT2   |  1349|
+|5     |LUT3   |   747|
+|6     |LUT4   |   167|
+|7     |LUT5   |  1064|
+|8     |LUT6   |   109|
+|9     |FDCE   |   785|
+|10    |FDPE   |   758|
+|11    |LDC    |   672|
+|12    |IBUF   |   514|
+|13    |OBUF   |   161|
++------+-------+------+
+
+Report Instance Areas: 
++------+------------------+-----------+------+
+|      |Instance          |Module     |Cells |
++------+------------------+-----------+------+
+|1     |top               |           |  6385|
+|2     |  W_generate_inst |W_generate |  3765|
+|3     |  update_inst     |update     |  1944|
++------+------------------+-----------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 606.297 ; gain = 344.512
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 24 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 606.297 ; gain = 344.512
+Synthesis Optimization Complete : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 606.297 ; gain = 344.512
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 728 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 676.930 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 672 instances were transformed.
+  LDC => LDCE: 672 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+38 Infos, 24 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 676.930 ; gain = 423.547
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 676.930 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'E:/Vivado project/A_7/sha_1/Vivado_project/sha1_top/sha1_top.runs/synth_1/sha1_top.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file sha1_top_utilization_synth.rpt -pb sha1_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Jun 27 15:09:13 2024...

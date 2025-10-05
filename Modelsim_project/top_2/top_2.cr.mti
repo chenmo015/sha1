@@ -1,0 +1,50 @@
+{E:/Vivado project/A_7/sha_1/rtl/the requirement of thacher/top_2.v} {1 {vlog -work work -vopt {E:/Vivado project/A_7/sha_1/rtl/the requirement of thacher/top_2.v}
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module top_2
+
+Top level modules:
+	top_2
+
+} {} {}} {E:/Vivado project/A_7/sha_1/rtl/the requirement of thacher/top_2_tb.v} {1 {vlog -work work -vopt {E:/Vivado project/A_7/sha_1/rtl/the requirement of thacher/top_2_tb.v}
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module top_2_tb
+
+Top level modules:
+	top_2_tb
+
+} {} {}} {E:/Vivado project/A_7/sha_1/rtl/the requirement of thacher/W_generate.v} {1 {vlog -work work -vopt {E:/Vivado project/A_7/sha_1/rtl/the requirement of thacher/W_generate.v}
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module W_generate
+
+Top level modules:
+	W_generate
+
+} {} {}} {E:/Vivado project/A_7/sha_1/rtl/the requirement of thacher/SM_2.v} {1 {vlog -work work -vopt {E:/Vivado project/A_7/sha_1/rtl/the requirement of thacher/SM_2.v}
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module SM_2
+
+Top level modules:
+	SM_2
+
+} {} {}} {E:/Vivado project/A_7/sha_1/rtl/the requirement of thacher/update.v} {1 {vlog -work work -vopt {E:/Vivado project/A_7/sha_1/rtl/the requirement of thacher/update.v}
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module update
+
+Top level modules:
+	update
+
+} {} {}} {E:/Vivado project/A_7/sha_1/rtl/the requirement of thacher/SRAM.v} {1 {vlog -work work -vopt {E:/Vivado project/A_7/sha_1/rtl/the requirement of thacher/SRAM.v}
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module SRAM
+
+Top level modules:
+	SRAM
+
+} {} {}} {E:/Vivado project/A_7/sha_1/rtl/the requirement of thacher/sha1_top.v} {1 {vlog -work work -vopt {E:/Vivado project/A_7/sha_1/rtl/the requirement of thacher/sha1_top.v}
+Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+-- Compiling module sha1_top
+
+Top level modules:
+	sha1_top
+
+} {} {}}
